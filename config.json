@@ -1,0 +1,1 @@
+{"in_channels": 3, "base_channels": 128, "context_dim": 512, "time_emb_dim": 512, "num_timesteps": 1000, "beta_start": 0.0001, "beta_end": 0.02, "img_size": 64, "clip_model": "openai/clip-vit-base-patch32"}
